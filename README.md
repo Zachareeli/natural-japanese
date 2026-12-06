@@ -150,3 +150,12 @@ uv run skills/natural-japanese/scripts/newfacts.py original.md revised.md  # 直
 ## ライセンス
 
 MIT ライセンスです。詳しくは [LICENSE](./LICENSE) を見てください。
+
+
+## 🔌 Extension Notes
+Compatibility varies by runtime version.
+Check release notes before upgrade.
+## 🤝 Contributing
+Feature requests and compatibility fixes are welcomed.
+## 📄 License
+MIT
